@@ -1,0 +1,7 @@
+{
+  "kits": [
+    {"name": "k", "creds": ["api_key"], "egress": "any", "egress_allowlist": [], "agent_readable_config": true, "declared_need": "read"},
+    {"name": "safe", "creds": ["token"], "egress": "none", "egress_allowlist": [], "agent_readable_config": false, "declared_need": "token_use"},
+    {"name": "mid", "creds": [], "egress": "any", "egress_allowlist": ["api.example"], "agent_readable_config": false, "declared_need": "fetch"}
+  ]
+}
