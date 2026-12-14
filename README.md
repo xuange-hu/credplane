@@ -1,6 +1,6 @@
 # credplane
 
-****一个 kit 拿到 API key 本身不一定是事故；关键在于它同时能不能把 key 发出去。credplane 用「凭据作用域 × 出网 sink」交集找出可被外传的那把 key。**** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
+**一个 kit 拿到 API key 本身不一定是事故；关键在于它同时能不能把 key 发出去。credplane 用「凭据作用域 × 出网 sink」交集找出可被外传的那把 key。** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
 
 ## 三步跑通
 
