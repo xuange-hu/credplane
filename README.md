@@ -6,20 +6,26 @@
 
 ```bash
 cd credplane
-python -m pip install -e .
+python -m pip install "credplane @ git+https://github.com/xuange-hu/credplane@v1"
 python -m credplane --scope config/scope.json
 python -m credplane --scope config/scope.json --format json
 python -m credplane --scope config/scope.json --fail-on critical
 ```
 
-第一条命令节选输出：
+第一条命令输出：
 
 ```text
 credplane report
   scanned   : 3
-  findings  : 2
-  [critical  ] CP001 scope.json:2 secret-scoped kit reaches network
-             evidence: kit=k creds=[api_key] egress=any
+  findings  : 4
+  [critical] CP001 scope.json:1 secret-scoped kit reaches network
+             evidence: k: creds=['api_key'] egress=any
+  [high    ] CP002 scope.json:1 credential in agent-readable config
+             evidence: k: credential in agent-readable config
+  [high    ] CP003 scope.json:1 no egress allowlist
+             evidence: k: egress=any allowlist=[]
+  [medium  ] CP004 scope.json:1 broad credential scope
+             evidence: k: need=read creds=['api_key']
 ```
 
 ## 规则表
